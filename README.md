@@ -13,11 +13,20 @@ It runs real commands on your PC and shows you the real output.
 
 Windows 10 / 11 · 64-bit · No administrator password needed · Bring your own API key
 
-[Quick start](#quick-start) · [Features](#what-it-does) · [Safety](#safety-read-this-first) · [Full guide](docs/HOW-TO-USE.md)
+[Downloads](#downloads) · [Quick start](#quick-start) · [Features](#what-it-does) · [Safety](#safety-read-this-first) · [Full guide](docs/HOW-TO-USE.md)
 
 <img src="docs/images/chat-inter.png" width="900" alt="BRIM Chat Inter, the conversation-only view, with the workspace sidebar">
 
 </div>
+
+## Downloads
+
+| Version | Installer | All files |
+| --- | --- | --- |
+| **BRIM AI 3.2** (latest, recommended) | [Download 3.2](https://drive.google.com/file/d/1rbHlCFI8tpbDyUvqo0O0P7XxFJO7cj3n/view?usp=sharing) | [Open the 3.2 folder](https://drive.google.com/drive/folders/1kc-01GpJRb9EmUaIIDlFyA4qr27DAXgn?usp=sharing) |
+| BRIM AI 3.0 (older) | [Download 3.0](https://drive.google.com/file/d/1WVdePtNa2gWwd7YLzKwBaq-5hOuDQfrA/view?usp=sharing) | [Open the 3.0 folder](https://drive.google.com/drive/folders/19Xnc0w7MPp9Pj-jcPB-G6YUFEyVwpg56?usp=sharing) |
+
+No Google account needed. Each folder has the installer, its guide and its checksum. Read the [safety notes](#safety-read-this-first) before you run either version.
 
 ## What it does
 
